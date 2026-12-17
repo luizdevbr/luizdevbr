@@ -1,6 +1,7 @@
 # Olá! 👋 Eu sou o Luiz Antonio
 
 💻 **Desenvolvedor Web | PHP | Laravel | Full Stack**
+
 🇧🇷 Brasil
 
 Sou desenvolvedor web, apaixonado por tecnologia e pelo desenvolvimento de soluções que resolvem problemas reais.
