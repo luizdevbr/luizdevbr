@@ -13,7 +13,20 @@ Estou sempre buscando aprender, aprimorar minhas habilidades e transformar conhe
 
 ## 🌐 Onde me encontrar
 
-\<p align="left">   \<a href="[https://github.com/luizdevbr](https://github.com/luizdevbr)">     \<img src="[https://img.shields.io/badge/GitHub-LuizDevBR-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-LuizDevBR-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://linkedin.com/in/oluizdev/](https://linkedin.com/in/oluizdev/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Luiz%20Dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Luiz%20Dev-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/o_luizdev/](https://www.instagram.com/o_luizdev/)">     \<img src="[https://img.shields.io/badge/Instagram-@O_LUIZDEV-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-@O_LUIZDEV-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://oluizdev.com.br](https://oluizdev.com.br)">     \<img src="[https://img.shields.io/badge/Portfólio-oluizdev.com.br-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfólio-oluizdev.com.br-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/luizdevbr">
+    <img src="https://img.shields.io/badge/GitHub-LuizDevBR-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/oluizdev/">
+    <img src="https://img.shields.io/badge/LinkedIn-Luiz%20Dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/o_luizdev/">
+    <img src="https://img.shields.io/badge/Instagram-@O_LUIZDEV-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://oluizdev.com.br">
+    <img src="https://img.shields.io/badge/Portfólio-oluizdev.com.br-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -64,10 +77,10 @@ Alguns dos meus trabalhos também estão disponíveis no meu portfólio:
 
 ## 📊 GitHub Stats
 
-\<p align="left">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=luizdevbr&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=luizdevbr\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=luizdevbr&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=luizdevbr\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=luizdevbr&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luizdevbr&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
