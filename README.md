@@ -65,6 +65,8 @@ Estou sempre buscando aprender, aprimorar minhas habilidades e transformar conhe
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+---
+
 ## 📂 Projetos
 
 Aqui você encontra projetos pessoais, aplicações desenvolvidas durante meus estudos e projetos práticos que utilizo para aprimorar minhas habilidades.
